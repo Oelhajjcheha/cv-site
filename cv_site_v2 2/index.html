@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Omar El Hajj Chehade — CV</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>Omar El Hajj Chehade</h1>
+      <p class="tagline">Software Development &amp; DevOps — Student</p>
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>Motivated software and DevOps student with strong foundations in version control,
+      CI/CD, and modern web development. Comfortable iterating with GitHub Copilot and writing
+      clean, maintainable code.</p>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <article>
+        <h3>Student Projects — IE University</h3>
+        <p class="meta">2025 — Madrid, Spain</p>
+        <ul>
+          <li>Built and deployed personal CV website via GitHub Pages.</li>
+          <li>Practiced prompt-driven refactors with GitHub Copilot.</li>
+          <li>Applied semantic HTML and modular CSS with accessibility in mind.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <p><strong>IE University</strong> — BSc, 2025 cohort</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <ul>
+        <li><a href="#">CV Website</a> — Static site deployed via GitHub Pages.</li>
+        <li><a href="#">DevOps Pipeline Demo</a> — Example of CI setup for tests and linting.</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul>
+        <li>HTML5 / CSS3</li>
+        <li>JavaScript (Basics)</li>
+        <li>Git & GitHub</li>
+        <li>GitHub Copilot</li>
+        <li>CI/CD basics</li>
+        <li>Prompt Engineering</li>
+      </ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:omhajj2005@gmail.com">omhajj2005@gmail.com</a><br />
+        LinkedIn: <a href="https://www.linkedin.com/in/omar-el-hajj-chehade">Omar El Hajj Chehade</a><br />
+        GitHub: <a href="https://github.com/oelhajjcheha">oelhajjcheha</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> Omar El Hajj Chehade</small>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
